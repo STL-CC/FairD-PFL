@@ -1,6 +1,6 @@
 # FairD-PFL
 
-This repository contains the official code for our FairD-PFL model. The method combines personalized federated learning with fairness-aware regularization for multi-site neuroimaging classification. The code has been standardized and successfully passed preliminary tests. It is operational, though it may still requires a deeper technical review from all authors.
+This repository contains the official code for our FairD-PFL model. The method combines personalized federated learning with fairness-aware regularization for multi-site neuroimaging classification. The code has been standardized and successfully passed preliminary tests. It is operational, though it may still requires a deeper technical review.
 
 ## Highlights
 - Dual-view brain connectivity features (AAL + CC200)
